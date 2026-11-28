@@ -1,0 +1,16 @@
+[DEFAULT]
+bantime = 1h
+findtime = 10m
+ignoreip = 127.0.0.1/8 <ADMIN_LAN_CIDR>
+
+[haproxy-abuse]
+enabled = true
+filter = haproxy-abuse
+logpath = /var/log/haproxy.log
+maxretry = 30
+
+[nginx-login]
+enabled = true
+filter = nginx-login
+logpath = /var/log/nginx/app.access.log
+maxretry = 10
